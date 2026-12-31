@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слон — одежда, обувь, сумки и аксессуары в Чите</title>
+<meta name="description" content="Магазин «Слон» в Чите: одежда, обувь, сумки и аксессуары. Улица Ленина 127А. Позвоните: +7 914 455-35-67.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#15191C;
+  --ink:#F2F4F4;
+  --accent:#B7D6FB;
+  --muted:rgba(242,244,244,.66);
+  --line:rgba(242,244,244,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:400 16px/1.55 'Onest','PT Sans',Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+@media (max-width:600px){.wrap{padding:0 18px}}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,.brand{font-family:'Unbounded','PT Sans',Arial,sans-serif}
+
+/* ── шапка ── */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:26px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;font-weight:500;min-height:44px}
+.brand svg{display:block}
+.nav{display:flex;gap:8px}
+.nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:12px 10px;min-height:44px;display:inline-flex;align-items:center;transition:color .18s ease}
+.nav a:hover{color:var(--ink)}
+
+/* ── обложка ── */
+.hero{padding:52px 0 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:end}
+.name{
+  margin:0;
+  font-size:clamp(64px,19.5vw,196px);
+  line-height:.94;
+  letter-spacing:.01em;
+  font-weight:700;
+}
+.under{border-top:1px solid var(--ink);margin-top:4px;padding-top:12px}
+.labels{margin:0;color:var(--muted);font-size:13px;letter-spacing:.13em}
+.axis{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:30px;flex-wrap:wrap}
+.spec{margin:0;font-size:clamp(17px,2.2vw,22px);max-width:26em}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:52px;padding:14px 34px;border-radius:3px;
+  background:var(--accent);color:var(--bg);
+  font:600 17px/1 'Onest','PT Sans',Arial,sans-serif;
+  text-decoration:none;white-space:nowrap;
+  transition:background .18s ease,transform .18s ease;
+}
+.btn:hover{background:#d3e5fd;transform:translateY(-1px)}
+.stage{padding-bottom:6px}
+.stage svg{display:block;width:100%;height:auto}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .stage{max-width:340px;margin-top:8px}
+}
+
+/* ── шов между разделами: форма «С» ── */
+.seam{display:flex;align-items:center;gap:14px;padding:64px 0 0}
+.seam svg{flex:none;display:block}
+.seam i{display:block;height:1px;background:var(--line);flex:1}
+
+/* ── разделы ── */
+section{scroll-margin-top:20px}
+.sec-title{margin:0;font-weight:700;font-size:clamp(34px,6.4vw,58px);line-height:1.04;letter-spacing:.01em}
+#tovar{padding:34px 0 0}
+.lead{margin:18px 0 0;max-width:34em;font-size:clamp(16px,2vw,19px)}
+.lead b{color:var(--accent);font-weight:600}
+.kinds{margin:36px 0 0;padding:0;list-style:none}
+.kinds li{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:8px 28px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}
+.kinds li:last-child{border-bottom:1px solid var(--line)}
+.kinds .k{font-family:'Unbounded','PT Sans',Arial,sans-serif;font-weight:500;font-size:clamp(19px,2.6vw,26px)}
+.kinds .d{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:600px){
+  .kinds li{grid-template-columns:1fr;gap:4px}
+}
+
+/* ── контакты ── */
+#contacts{padding:34px 0 64px}
+#contacts .sec-title{font-size:clamp(26px,4vw,38px)}
+.bigphone{
+  display:inline-block;margin:22px 0 0;
+  font-family:'Unbounded','PT Sans',Arial,sans-serif;font-weight:700;
+  font-size:clamp(26px,5.6vw,52px);line-height:1.15;
+  color:var(--ink);text-decoration:none;letter-spacing:.01em;
+  transition:color .18s ease;
+}
+.bigphone:hover{color:var(--accent)}
+.rows{margin:34px 0 0;max-width:640px}
+.row{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .val{font-size:16px}
+.copy{
+  margin-left:auto;min-height:44px;padding:8px 14px;
+  background:none;border:1px solid var(--line);border-radius:3px;
+  color:var(--muted);font:400 13px/1 'Onest','PT Sans',Arial,sans-serif;
+  cursor:pointer;transition:color .18s ease,border-color .18s ease;
+}
+.copy:hover{color:var(--ink);border-color:var(--muted)}
+.copy.ok{color:var(--accent);border-color:var(--accent)}
+.mapbtn{
+  margin:30px 0 0;min-height:44px;padding:12px 22px;
+  background:none;border:1px solid var(--muted);border-radius:3px;
+  color:var(--ink);font:400 15px/1 'Onest','PT Sans',Arial,sans-serif;
+  cursor:pointer;transition:border-color .18s ease,color .18s ease;
+}
+.mapbtn:hover{border-color:var(--accent);color:var(--accent)}
+.mapbox{margin-top:20px;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.mapbox iframe{width:100%;height:100%;border:0;display:block}
+.vk{display:inline-block;margin:30px 0 0;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding:6px 0;min-height:44px;transition:color .18s ease,border-color .18s ease}
+.vk:hover{color:var(--accent);border-color:var(--accent)}
+footer{padding:0 0 40px;color:var(--muted);font-size:13px}
+
+/* ── проявление подписей ── */
+html.js .rv{opacity:0;transform:translateY(6px);transition:opacity .22s ease,transform .22s ease}
+html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .rv{opacity:1;transform:none;transition:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Слон — на начало страницы">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <path d="M21.5 6.2 A10.6 10.6 0 1 0 21.5 19.8" stroke="#B7D6FB" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      Слон
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#tovar">Товар</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+</div>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1 class="name">Слон</h1>
+          <div class="under">
+            <p class="labels rv in">Магазины · Чита</p>
+            <div class="axis">
+              <p class="spec">Одежда, обувь, сумки и Аксессуары</p>
+              <a class="btn" href="tel:+79144553567">Позвонить</a>
+            </div>
+          </div>
+        </div>
+        <div class="stage">
+          <svg viewBox="0 0 340 250" fill="none" role="img" aria-label="Контур сумки: корпус с ручками, бликом вдоль края и выносной подписью «ручки»">
+            <path d="M125 108 C125 52 215 52 215 108" stroke="#F2F4F4" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="70" y="108" width="200" height="118" rx="14" stroke="#F2F4F4" stroke-width="2.5"/>
+            <path d="M70 150 L70 122" stroke="#B7D6FB" stroke-width="4" stroke-linecap="round"/>
+            <path d="M170 55 L262 34" stroke="#B7D6FB" stroke-width="1.4" stroke-dasharray="4 5"/>
+            <circle cx="170" cy="55" r="3" fill="#B7D6FB"/>
+            <text x="270" y="38" fill="#B7D6FB" font-size="15" font-family="Onest, PT Sans, Arial, sans-serif">ручки</text>
+            <path d="M118 226 H222" stroke="rgba(242,244,244,.35)" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="seam" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M21.5 6.2 A10.6 10.6 0 1 0 21.5 19.8" stroke="#B7D6FB" stroke-width="2" stroke-linecap="round"/></svg>
+      <i></i>
+    </div>
+
+    <section id="tovar">
+      <h2 class="sec-title rv">Товар</h2>
+      <p class="lead rv">Назовите по телефону <b>точное наименование или артикул</b> — ответим, есть ли вещь в наличии, и назовём цену.</p>
+      <ul class="kinds">
+        <li class="rv">
+          <span class="k">Одежда</span>
+          <p class="d">При звонке скажите модель и размер</p>
+        </li>
+        <li class="rv">
+          <span class="k">Обувь</span>
+          <p class="d">При звонке скажите модель и размер</p>
+        </li>
+        <li class="rv">
+          <span class="k">Сумки</span>
+          <p class="d">Назовите модель или артикул</p>
+        </li>
+        <li class="rv">
+          <span class="k">Аксессуары</span>
+          <p class="d">Назовите наименование</p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="seam" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M21.5 6.2 A10.6 10.6 0 1 0 21.5 19.8" stroke="#B7D6FB" stroke-width="2" stroke-linecap="round"/></svg>
+      <i></i>
+    </div>
+
+    <section id="contacts">
+      <h2 class="sec-title rv">Контакты</h2>
+      <div class="rv">
+        <a class="bigphone" href="tel:+79144553567">+7 914 455-35-67</a>
+      </div>
+      <div class="rows">
+        <div class="row">
+          <span class="val">Чита, улица Ленина 127А</span>
+          <button class="copy" type="button" data-copy="Чита, улица Ленина 127А">Скопировать адрес</button>
+        </div>
+        <div class="row">
+          <span class="val">52.036388, 113.492348</span>
+          <button class="copy" type="button" data-copy="52.036388, 113.492348">Скопировать координаты</button>
+        </div>
+      </div>
+      <button class="mapbtn" type="button" id="mapbtn">Показать на карте</button>
+      <div id="mapholder"></div>
+      <div><a class="vk" href="https://vk.com/magazin_slon" rel="noopener">ВКонтакте</a></div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap">«Слон» — магазин одежды, обуви, сумок и аксессуаров</div>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var d=document;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* копирование */
+  function copy(text,btn){
+    function done(){btn.classList.add('ok');var t=btn.textContent;btn.textContent='Скопировано';
+      setTimeout(function(){btn.classList.remove('ok');btn.textContent=t;},1600);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,function(){fallback(text,done);});
+    }else{fallback(text,done);}
+  }
+  function fallback(text,done){
+    var ta=d.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
+    ta.style.position='fixed';ta.style.left='-9999px';d.body.appendChild(ta);
+    ta.select();try{d.execCommand('copy');done();}catch(e){}d.body.removeChild(ta);
+  }
+  var btns=d.querySelectorAll('.copy');
+  for(var i=0;i<btns.length;i++){(function(b){b.addEventListener('click',function(){copy(b.getAttribute('data-copy'),b);});})(btns[i]);}
+  /* карта по запросу */
+  var mb=d.getElementById('mapbtn');
+  if(mb){mb.addEventListener('click',function(){
+    var f=d.createElement('iframe');
+    f.setAttribute('title','Карта: магазин «Слон», Чита, улица Ленина 127А');
+    f.setAttribute('loading','lazy');
+    f.src='https://yandex.ru/map-widget/v1/?ll=113.492348%2C52.036388&pt=113.492348%2C52.036388&z=17';
+    var box=d.createElement('div');box.className='mapbox';box.appendChild(f);
+    mb.parentNode.insertBefore(box,mb);mb.parentNode.removeChild(mb);
+  });}
+  /* проявление подписей при переходе к разделу */
+  if(!reduce&&'IntersectionObserver' in window){
+    d.documentElement.classList.add('js');
+    var els=d.querySelectorAll('.rv');
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.15});
+    for(var j=0;j<els.length;j++){
+      var r=els[j].getBoundingClientRect();
+      if(r.top<window.innerHeight*0.9){els[j].classList.add('in');}
+      else{io.observe(els[j]);}
+    }
+  }
+})();
+</script>
+</body>
+</html>
